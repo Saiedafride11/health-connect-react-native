@@ -9,56 +9,15 @@ import {
   TouchableOpacity,
   View,
 } from "react-native";
+import {
+  onlineServices,
+  otherServices,
+  twentyFourServices,
+} from "../fake_date/services";
 import Colors from "../shared/Colors";
 import ThemedView from "../shared/ThemedView";
 
 const tabs = ["Online Service", "24X7 Service", "Other"];
-
-const onlineServices = [
-  {
-    title: "HomeCall",
-    icon: require("../../assets/images/icon/home-tab/01.png"),
-  },
-  {
-    title: "Pharmacy",
-    icon: require("../../assets/images/icon/home-tab/02.png"),
-  },
-  {
-    title: "Physiotherapy",
-    icon: require("../../assets/images/icon/home-tab/03.png"),
-  },
-  { title: "Shop", icon: require("../../assets/images/icon/home-tab/04.png") },
-];
-
-const twentyFourServices = [
-  {
-    title: "Ambulance",
-    icon: require("../../assets/images/icon/home-tab/05.png"),
-  },
-  {
-    title: "Emergency",
-    icon: require("../../assets/images/icon/home-tab/06.png"),
-  },
-  {
-    title: "Pharmacy",
-    icon: require("../../assets/images/icon/home-tab/07.png"),
-  },
-  {
-    title: "Indoor",
-    icon: require("../../assets/images/icon/home-tab/08.png"),
-  },
-];
-
-const otherServices = [
-  {
-    title: "Tourism",
-    icon: require("../../assets/images/icon/home-tab/09.png"),
-  },
-  {
-    title: "Package",
-    icon: require("../../assets/images/icon/home-tab/10.png"),
-  },
-];
 
 export default function HomeTabs() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -148,7 +107,7 @@ const styles = StyleSheet.create({
     borderColor: "#707070",
     borderRadius: 25,
     padding: 4,
-    backgroundColor: "#fff",
+    backgroundColor: Colors.WHITE,
   },
   tab: {
     paddingVertical: 7,
@@ -160,7 +119,7 @@ const styles = StyleSheet.create({
     fontWeight: "600",
   },
   activeTabText: {
-    color: "#fff",
+    color: Colors.WHITE,
   },
   contentBox: {
     marginTop: 20,
@@ -200,7 +159,6 @@ const styles = StyleSheet.create({
     height: 25,
     tintColor: Colors.WHITE,
   },
-
   label: {
     fontSize: 14,
     fontWeight: "500",

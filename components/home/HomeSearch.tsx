@@ -31,15 +31,13 @@ const HomeSearch = ({ setIsSearchOpen, searchText, setSearchText }: any) => {
             style={styles.backButton}
             onPress={() => setIsSearchOpen(false)}
           >
-            <Ionicons name="chevron-back" size={20} color="#4CAF50" />
+            <Ionicons name="chevron-back" size={20} color={Colors.PRIMARY} />
           </TouchableOpacity>
 
           <Text style={styles.title}>Search Doctor's</Text>
         </View>
 
         {/* Search Bar */}
-
-        {/* Bottom Section */}
         <View style={styles.searchContentWrapper}>
           <View style={styles.searchBox}>
             <Image
@@ -85,11 +83,11 @@ export default HomeSearch;
 const styles = StyleSheet.create({
   searchCardContainer: {
     padding: 25,
-    backgroundColor: "#fff",
+    backgroundColor: Colors.WHITE,
     borderBottomLeftRadius: 25,
     borderBottomRightRadius: 25,
     marginBottom: 20,
-    shadowColor: "#000",
+    shadowColor: Colors.BLACK,
     shadowOpacity: 0.1,
     shadowRadius: 1,
     elevation: 3,
@@ -108,7 +106,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
     elevation: 3,
-    shadowColor: "#000",
+    shadowColor: Colors.BLACK,
     shadowOpacity: 0.1,
     shadowRadius: 3,
     shadowOffset: { width: 0, height: 2 },
@@ -129,7 +127,7 @@ const styles = StyleSheet.create({
     flex: 1,
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#EBEFF8",
+    backgroundColor: Colors.GRAY,
     borderColor: Colors.PRIMARY,
     borderWidth: 1,
     borderRadius: 18,

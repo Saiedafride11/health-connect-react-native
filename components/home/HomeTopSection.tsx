@@ -162,7 +162,6 @@ const styles = StyleSheet.create({
     height: 22,
     marginRight: 6,
   },
-
   input: {
     flex: 1,
     fontSize: 15,

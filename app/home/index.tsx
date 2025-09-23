@@ -27,7 +27,14 @@ const Home = () => {
               setIsSearchOpen={setIsSearchOpen}
               setSearchText={setSearchText}
             />
-            {!isServiceOpen ? (
+            {isServiceOpen ? (
+              <>
+                <HomeAppointmentSection
+                  isServiceOpen={isServiceOpen}
+                  setIsServiceOpen={setIsServiceOpen}
+                />
+              </>
+            ) : (
               <>
                 <HomeSliderSection />
                 <HomeAppointmentSection
@@ -35,13 +42,6 @@ const Home = () => {
                   setIsServiceOpen={setIsServiceOpen}
                 />
                 <HomeTabs />
-              </>
-            ) : (
-              <>
-                <HomeAppointmentSection
-                  isServiceOpen={isServiceOpen}
-                  setIsServiceOpen={setIsServiceOpen}
-                />
               </>
             )}
           </>

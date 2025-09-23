@@ -22,7 +22,6 @@ const SearchDoctorsList = ({ data }: { data: Doctor[] }) => {
               />
 
               <View style={styles.card}>
-                {/* Avatar */}
                 <View style={styles.avatar}>
                   <Image
                     source={require("../../assets/images/icon/user.png")}
@@ -30,7 +29,6 @@ const SearchDoctorsList = ({ data }: { data: Doctor[] }) => {
                   />
                 </View>
 
-                {/* Texts */}
                 <View style={styles.texts}>
                   <Text style={styles.name}>{item.name}</Text>
                   <Text style={styles.specialty}>{item.specialty}</Text>
@@ -81,7 +79,7 @@ const styles = StyleSheet.create({
   avatar: {
     width: 45,
     height: 45,
-    backgroundColor: "#fff",
+    backgroundColor: Colors.WHITE,
     alignItems: "center",
     justifyContent: "center",
     borderRadius: 7,
@@ -96,7 +94,7 @@ const styles = StyleSheet.create({
   name: {
     fontSize: 15,
     fontWeight: "bold",
-    color: "#fff",
+    color: Colors.WHITE,
   },
   specialty: {
     fontSize: 13,

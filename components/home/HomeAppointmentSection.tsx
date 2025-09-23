@@ -8,51 +8,13 @@ import {
   Text,
   View,
 } from "react-native";
+import { services } from "../fake_date/services";
 import Colors from "../shared/Colors";
 import ServiceBackButton from "../shared/ServiceBackButton";
 import ThemedView from "../shared/ThemedView";
 
 const appointmentBg = require("../../assets/images/bg/appointment-bg.png");
 const activeAppointmentBg = require("../../assets/images/bg/appointment-active-bg.png");
-
-const services = [
-  {
-    title: "My Services",
-    icon: require("../../assets/images/icon/services/01.png"),
-  },
-  {
-    title: "General Hospital",
-    icon: require("../../assets/images/icon/services/02.png"),
-  },
-  {
-    title: "Dental Hospital",
-    icon: require("../../assets/images/icon/services/03.png"),
-  },
-  {
-    title: "My Doctor",
-    icon: require("../../assets/images/icon/services/04.png"),
-  },
-  {
-    title: "My Family",
-    icon: require("../../assets/images/icon/services/05.png"),
-  },
-  {
-    title: "Appointment",
-    icon: require("../../assets/images/icon/services/06.png"),
-  },
-  {
-    title: "My Reports",
-    icon: require("../../assets/images/icon/services/07.png"),
-  },
-  {
-    title: "My Orders",
-    icon: require("../../assets/images/icon/services/08.png"),
-  },
-  {
-    title: "My Prescription",
-    icon: require("../../assets/images/icon/services/09.png"),
-  },
-];
 
 export default function HomeAppointmentSection({
   isServiceOpen,

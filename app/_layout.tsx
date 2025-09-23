@@ -25,10 +25,7 @@ export default function RootLayout() {
         }}
         listeners={({ navigation }) => ({
           tabPress: (e) => {
-            // Prevent default
             e.preventDefault();
-
-            // Reset Home screen state
             navigation.reset({
               index: 0,
               routes: [{ name: "home" }],
@@ -97,12 +94,12 @@ const styles = StyleSheet.create({
     height: 80,
     elevation: 1,
     marginHorizontal: 20,
+    paddingHorizontal: 10,
     flex: 1,
     alignItems: "center",
     justifyContent: "center",
     paddingTop: 12,
   },
-
   tabLabel: {
     fontSize: 12,
     fontWeight: "500",

@@ -1,6 +1,7 @@
 import { Ionicons } from "@expo/vector-icons";
 import React from "react";
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
+import Colors from "./Colors";
 
 const ServiceBackButton = ({ setIsServiceOpen }: any) => {
   return (
@@ -9,7 +10,7 @@ const ServiceBackButton = ({ setIsServiceOpen }: any) => {
         style={styles.backButton}
         onPress={() => setIsServiceOpen(false)}
       >
-        <Ionicons name="chevron-back" size={20} color="#4CAF50" />
+        <Ionicons name="chevron-back" size={20} color={Colors.PRIMARY} />
       </TouchableOpacity>
 
       <View style={styles.titleWrapper}>
@@ -47,7 +48,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     alignItems: "center",
     elevation: 3,
-    shadowColor: "#000",
+    shadowColor: Colors.BLACK,
     shadowOpacity: 0.1,
     shadowRadius: 3,
     shadowOffset: { width: 0, height: 2 },
@@ -72,7 +73,7 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 22,
     fontWeight: "bold",
-    color: "#4CAF50",
+    color: Colors.PRIMARY,
     marginHorizontal: 6,
   },
 });
