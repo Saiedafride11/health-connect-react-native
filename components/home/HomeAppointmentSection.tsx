@@ -12,7 +12,6 @@ import { services } from "../fake_date/services";
 import Colors from "../shared/Colors";
 import ServiceBackButton from "../shared/ServiceBackButton";
 import ThemedView from "../shared/ThemedView";
-
 const appointmentBg = require("../../assets/images/bg/appointment-bg.png");
 const activeAppointmentBg = require("../../assets/images/bg/appointment-active-bg.png");
 
