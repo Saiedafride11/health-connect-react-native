@@ -1,4 +1,5 @@
 import HomeAppointmentSection from "@/components/home/HomeAppointmentSection";
+import HomeSearch from "@/components/home/HomeSearch";
 import HomeSliderSection from "@/components/home/HomeSliderSection";
 import HomeTabs from "@/components/home/HomeTabs";
 import HomeTopSection from "@/components/home/HomeTopSection";
@@ -8,25 +9,41 @@ import { ScrollView, StyleSheet } from "react-native";
 
 const Home = () => {
   const [isServiceOpen, setIsServiceOpen] = useState(false);
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const [searchText, setSearchText] = useState("");
+
   return (
     <ThemedView style={styles.container} safe={true}>
       <ScrollView showsVerticalScrollIndicator={false}>
-        <HomeTopSection />
-        {!isServiceOpen ? (
-          <>
-            <HomeSliderSection />
-            <HomeAppointmentSection
-              isServiceOpen={isServiceOpen}
-              setIsServiceOpen={setIsServiceOpen}
-            />
-            <HomeTabs />
-          </>
+        {isSearchOpen ? (
+          <HomeSearch
+            setIsSearchOpen={setIsSearchOpen}
+            searchText={searchText}
+            setSearchText={setSearchText}
+          />
         ) : (
           <>
-            <HomeAppointmentSection
-              isServiceOpen={isServiceOpen}
-              setIsServiceOpen={setIsServiceOpen}
+            <HomeTopSection
+              setIsSearchOpen={setIsSearchOpen}
+              setSearchText={setSearchText}
             />
+            {!isServiceOpen ? (
+              <>
+                <HomeSliderSection />
+                <HomeAppointmentSection
+                  isServiceOpen={isServiceOpen}
+                  setIsServiceOpen={setIsServiceOpen}
+                />
+                <HomeTabs />
+              </>
+            ) : (
+              <>
+                <HomeAppointmentSection
+                  isServiceOpen={isServiceOpen}
+                  setIsServiceOpen={setIsServiceOpen}
+                />
+              </>
+            )}
           </>
         )}
       </ScrollView>

@@ -11,7 +11,7 @@ import {
 import Colors from "../shared/Colors";
 import ThemedView from "../shared/ThemedView";
 
-const HomeTopSection = () => {
+const HomeTopSection = ({ setIsSearchOpen, setSearchText }: any) => {
   return (
     <ImageBackground
       source={require("../../assets/images/bg/header-bg.png")}
@@ -52,8 +52,12 @@ const HomeTopSection = () => {
 
             <TextInput
               style={styles.input}
-              placeholder="Search available doctors"
+              placeholder="Search available.."
               placeholderTextColor="#999"
+              onChangeText={(text) => {
+                setSearchText(text);
+                setIsSearchOpen(true);
+              }}
             />
 
             <Image

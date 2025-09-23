@@ -23,6 +23,18 @@ export default function RootLayout() {
             />
           ),
         }}
+        listeners={({ navigation }) => ({
+          tabPress: (e) => {
+            // Prevent default
+            e.preventDefault();
+
+            // Reset Home screen state
+            navigation.reset({
+              index: 0,
+              routes: [{ name: "home" }],
+            });
+          },
+        })}
       />
       <Tabs.Screen
         name="doctor"
